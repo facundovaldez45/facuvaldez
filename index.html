@@ -184,6 +184,14 @@ h2{font-weight:300;font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spac
       <div class="box"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="3" y="6" width="13" height="12" rx="3"/><path d="M16 10l5-3v10l-5-3z"/></svg></div><h3>Producción</h3><p>Grabación con cámara profesional y dron, en tu local, oficina o evento. Luz, sonido y encuadre cuidados.</p></div>
       <div class="box"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M4 7h16M4 12h10M4 17h13"/></svg></div><h3>Guion y estrategia</h3><p>Qué decir, a quién y en qué orden. Ganchos, formatos y una línea de contenido que lleva a la venta.</p></div>
       <div class="box"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M5 4l14 8-14 8z"/></svg></div><h3>Edición</h3><p>Ritmo, subtítulos, color y sonido pensados para retener en los primeros segundos y en el feed.</p></div>
+        </div>
+    <div class="plans">
+      <div class="plan"><span class="pt">Gestión de redes</span><div class="pp">desde <b>USD 450</b><small>/ mes</small></div>
+        <p>Estrategia, guiones, grabación con cámara y celular, edición, diseño de placas y carruseles, y publicación. Vos atendés tu negocio, yo me encargo de tus redes.</p>
+        <a class="cta" href="#presupuesto" data-pick="g">Quiero que lo charlemos</a></div>
+      <div class="plan"><span class="pt">Cobertura de evento</span><div class="pp">desde <b>USD 450</b></div>
+        <p>Jornada de 4 horas en La Plata. Te llevás un reel recap y 2 reels de entrevistas o lo que necesites. Dron y entrega en el día como extras.</p>
+        <a class="cta" href="#presupuesto" data-pick="e">Pedir presupuesto</a></div>
     </div>
   </div>
 </section>
@@ -215,6 +223,7 @@ footer{padding:26px 0 40px;color:#6f7896;font-size:13px}
 .wa{width:100%;justify-content:center;margin-top:14px;background:#22B35E;box-shadow:0 10px 30px rgba(34,179,94,.35);border:0;cursor:pointer}
 .wa:hover{background:#26c467}
 .hint{color:var(--sec);font-size:12px;margin:10px 0 0;text-align:center}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}.plan{padding:28px;border-radius:28px;background:linear-gradient(180deg,rgba(36,73,232,.22),rgba(255,255,255,.03));border:1px solid rgba(110,139,255,.35);display:flex;flex-direction:column;gap:12px}.plan .pt{font-weight:600;font-size:20px}.plan .pp{color:var(--sec);font-size:15px}.plan .pp b{font-weight:900;font-size:40px;color:#fff;letter-spacing:-.02em;margin:0 4px}.plan .pp small{font-size:14px}.plan p{margin:0;color:#c5cadb;line-height:1.55;flex:1}.plan .cta{align-self:flex-start}@media(max-width:860px){.plans{grid-template-columns:minmax(0,1fr)}}
 .fab{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;align-items:center;gap:8px;min-height:52px;padding:0 20px;border-radius:999px;background:#22B35E;color:#fff;font-weight:600;font-size:15px;box-shadow:0 12px 30px rgba(0,0,0,.4)}
 @media(max-width:860px){.qt{grid-template-columns:minmax(0,1fr)}.sum{position:static}.fields{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -224,18 +233,27 @@ footer{padding:26px 0 40px;color:#6f7896;font-size:13px}
     <p class="lead">Elegí lo que necesitás y te llega un mensaje listo para mandarme por WhatsApp. Te respondo con una propuesta a medida.</p>
     <div class="qt">
       <div class="qbox" id="qform">
-        <div class="qstep"><h3><b>1</b>¿Para qué es?</h3><div class="opts" data-k="tipo" data-one>
-          <button class="opt">Mi negocio o empresa</button><button class="opt">Mi marca personal</button></div></div>
-        <div class="qstep"><h3><b>2</b>¿Qué necesitás?</h3><div class="opts" data-k="serv">
-          <button class="opt">Grabación con cámara profesional</button><button class="opt">Edición de reels</button><button class="opt">Tomas con dron</button><button class="opt">Estrategia y guiones</button><button class="opt">Gestión de redes</button><button class="opt">Video para evento</button></div></div>
-        <div class="qstep"><h3><b>3</b>¿Cuántos videos por mes?</h3><div class="opts" data-k="cant" data-one>
-          <button class="opt">Uno solo</button><button class="opt">4 por mes</button><button class="opt">8 por mes</button><button class="opt">12 o más</button><button class="opt">No sé todavía</button></div></div>
-        <div class="qstep"><h3><b>4</b>¿Para cuándo?</h3><div class="opts" data-k="cuando" data-one>
-          <button class="opt">Lo antes posible</button><button class="opt">Este mes</button><button class="opt">El mes que viene</button><button class="opt">Estoy averiguando</button></div></div>
-        <div class="qstep"><h3><b>5</b>Tus datos</h3><div class="fields">
+        <div class="qstep"><h3><b>1</b>¿Qué servicio te interesa?</h3><div class="opts" data-k="srv" data-one>
+          <button class="opt" data-v="g">Gestión de redes</button><button class="opt" data-v="e">Cobertura de evento</button></div></div>
+        <div data-br="g" hidden>
+          <div class="qstep"><h3><b>2</b>¿Para qué es?</h3><div class="opts" data-k="tipo" data-one>
+            <button class="opt">Mi negocio o empresa</button><button class="opt">Mi marca personal</button></div></div>
+          <div class="qstep"><h3><b>3</b>¿Cuántos reels por mes?</h3><div class="opts" data-k="cant" data-one>
+            <button class="opt">6 por mes</button><button class="opt">8 por mes</button><button class="opt">12 por mes</button><button class="opt">Lo charlamos</button></div></div>
+          <div class="qstep"><h3><b>4</b>¿Cuándo querés arrancar?</h3><div class="opts" data-k="cuando" data-one>
+            <button class="opt">Lo antes posible</button><button class="opt">El mes que viene</button><button class="opt">Estoy averiguando</button></div></div>
+        </div>
+        <div data-br="e" hidden>
+          <div class="qstep"><h3><b>2</b>¿Querés sumar algo?</h3><div class="opts" data-k="ext">
+            <button class="opt" data-p="100">Tomas con dron · +USD 100</button><button class="opt" data-p="50">Edición entregada el mismo día · +USD 50</button></div></div>
+          <div class="qstep"><h3><b>3</b>Sobre el evento</h3><div class="fields">
+            <input id="qev" placeholder="Tipo de evento"><input id="qf" placeholder="Fecha"><input id="ql" placeholder="Lugar" style="grid-column:1/-1"></div>
+            <p class="hint" style="text-align:left;margin-bottom:22px" id="qest"></p></div>
+        </div>
+        <div class="qstep"><h3><b id="qdn">5</b>Tus datos</h3><div class="fields">
           <input id="qn" placeholder="Tu nombre" autocomplete="name"><input id="qb" placeholder="Negocio o marca">
           <input id="qi" placeholder="Instagram (@usuario)"><input id="qz" placeholder="Ciudad">
-          <textarea id="qo" placeholder="Contame en una línea qué querés lograr (opcional)"></textarea></div></div>
+          <textarea id="qo" placeholder="Contame con tus palabras qué necesitás o qué querés lograr"></textarea></div></div>
       </div>
       <div class="qbox sum">
         <h3>Tu mensaje</h3><p class="lead">Así me va a llegar. Lo podés editar en WhatsApp antes de enviarlo.</p>
@@ -325,14 +343,21 @@ document.getElementById('close').addEventListener('click',shut);
 document.querySelectorAll('.card video').forEach(v=>{const c=v.closest('.card');c.addEventListener('mouseenter',()=>{v.play().catch(()=>{})});c.addEventListener('mouseleave',()=>{v.pause()})});
 
 const WA="5492357412727";// número de WhatsApp con código de país, sin + ni espacios. Ej: 5492215551234
-const st={tipo:[],serv:[],cant:[],cuando:[]};
-document.querySelectorAll('#qform .opts').forEach(g=>{const k=g.dataset.k,one=g.hasAttribute('data-one');g.querySelectorAll('.opt').forEach(b=>{b.type='button';b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true';if(one)g.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed',String(on));st[k]=[...g.querySelectorAll('.opt[aria-pressed=true]')].map(x=>x.textContent);upd()})})});
-const val=id=>document.getElementById(id).value.trim();
-['qn','qb','qi','qz','qo'].forEach(id=>document.getElementById(id).addEventListener('input',()=>upd()));
-const build=()=>{const L=[];const n=val('qn'),b=val('qb');L.push(`Hola Facu! Soy ${n||'[tu nombre]'}${b?` de ${b}`:''}. Vi tu portfolio y quiero pedirte un presupuesto.`);L.push('');
- if(st.tipo.length)L.push(`Para: ${st.tipo[0]}`);if(st.serv.length)L.push(`Necesito: ${st.serv.join(', ')}`);if(st.cant.length)L.push(`Videos: ${st.cant[0]}`);if(st.cuando.length)L.push(`Para cuándo: ${st.cuando[0]}`);
- const ig=val('qi'),z=val('qz'),o=val('qo');if(ig)L.push(`Instagram: ${ig}`);if(z)L.push(`Ciudad: ${z}`);if(o){L.push('');L.push(o)}return L.join('\n')};
-const upd=()=>{document.getElementById('qmsg').textContent=build()};upd();
+const st={srv:[],tipo:[],cant:[],cuando:[],ext:[]};let EXT=0,SRV='';
+document.querySelectorAll('#qform .opts').forEach(g=>{const k=g.dataset.k,one=g.hasAttribute('data-one');g.querySelectorAll('.opt').forEach(b=>{b.type='button';b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true';if(one)g.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed',String(on));const sel=[...g.querySelectorAll('.opt[aria-pressed=true]')];st[k]=sel.map(x=>x.textContent);if(k==='srv')setSrv(sel[0]?sel[0].dataset.v:'');if(k==='ext')EXT=sel.reduce((t,x)=>t+(+x.dataset.p),0);upd()})})});
+const setSrv=v=>{SRV=v;document.querySelectorAll('[data-br]').forEach(d=>d.hidden=d.dataset.br!==v);document.getElementById('qdn').textContent=v==='g'?'5':v==='e'?'4':'2'};
+const val=id=>{const e=document.getElementById(id);return e?e.value.trim():''};
+['qn','qb','qi','qz','qo','qev','qf','ql'].forEach(id=>document.getElementById(id).addEventListener('input',()=>upd()));
+const build=()=>{const L=[];const n=val('qn'),b=val('qb');
+ const intro=SRV==='e'?'quiero pedirte un presupuesto para cubrir un evento.':SRV==='g'?'me interesa la gestión de redes.':'quiero pedirte un presupuesto.';
+ L.push(`Hola Facu! Soy ${n||'[tu nombre]'}${b?` de ${b}`:''}. Vi tu portfolio y ${intro}`);L.push('');
+ if(SRV==='g'){if(st.tipo.length)L.push(`Para: ${st.tipo[0]}`);if(st.cant.length)L.push(`Reels por mes: ${st.cant[0]}`);if(st.cuando.length)L.push(`Arrancar: ${st.cuando[0]}`)}
+ if(SRV==='e'){const ev=val('qev'),f=val('qf'),l=val('ql');if(ev)L.push(`Evento: ${ev}`);if(f)L.push(`Fecha: ${f}`);if(l)L.push(`Lugar: ${l}`);L.push(`Extras: ${st.ext.length?st.ext.map(x=>x.split(' ·')[0]).join(', '):'ninguno'}`);L.push(`Estimado: USD ${450+EXT}${/la plata/i.test(l)||!l?'':' + traslado'}`)}
+ const ig=val('qi'),z=val('qz'),o=val('qo');if(ig)L.push(`Instagram: ${ig}`);if(z)L.push(`Ciudad: ${z}`);if(o){L.push('');L.push(o)}
+ if(SRV==='g'){L.push('');L.push('¿Coordinamos una llamada corta para ver los planes?')}
+ return L.join('\n')};
+const upd=()=>{document.getElementById('qmsg').textContent=build();const e=document.getElementById('qest');if(e)e.textContent=`Estimado: USD ${450+EXT} (jornada de 4 h en La Plata, un reel recap y 2 reels más). Fuera de La Plata se suma el traslado.`};upd();
+document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>{const b=document.querySelector(`#qform .opt[data-v="${a.dataset.pick}"]`);if(b&&b.getAttribute('aria-pressed')!=='true')b.click()}));
 document.getElementById('qsend').addEventListener('click',()=>{const t=encodeURIComponent(build());const u=WA?`https://wa.me/${WA}?text=${t}`:`https://wa.me/?text=${t}`;window.open(u,'_blank','noopener')});
 const nav=document.getElementById('nav');const onS=()=>nav.classList.toggle('on',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
 

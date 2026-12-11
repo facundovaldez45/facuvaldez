@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Planes y precios · Facu Valdez</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2449E8;--blue2:#6E8BFF;--sec:#8992A7;--line:rgba(255,255,255,.14);--glass:rgba(255,255,255,.06)}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#F8F9FC;background:radial-gradient(1200px 700px at 50% -10%,rgba(36,73,232,.35),transparent 60%),linear-gradient(#06081A,#0D1236 50%,#05060F);min-height:100vh}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{padding:28px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:18px;color:#fff;text-decoration:none}.logo span{color:var(--blue2)}
+.back{color:#cfd3e2;font-size:14px;text-decoration:none;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--glass)}
+h1{font-weight:300;font-size:clamp(38px,6vw,64px);letter-spacing:-.03em;line-height:1.05;margin:40px 0 14px}
+h1 b{font-weight:800}
+.lead{color:#c5cadb;font-size:17px;line-height:1.6;max-width:640px;margin:0}
+h2{font-weight:600;font-size:24px;margin:64px 0 18px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{position:relative;padding:28px;border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.03));border:1px solid var(--line);backdrop-filter:blur(16px);display:flex;flex-direction:column}
+.card.rec{border-color:rgba(110,139,255,.7);background:linear-gradient(180deg,rgba(36,73,232,.35),rgba(255,255,255,.04));box-shadow:0 30px 70px rgba(36,73,232,.25)}
+.tag{position:absolute;top:-13px;left:28px;background:var(--blue);font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
+.name{font-weight:600;font-size:20px}
+.sub{color:var(--sec);font-size:14px;margin-top:4px}
+.price{margin:22px 0 4px;font-weight:900;font-size:46px;letter-spacing:-.03em}
+.price small{font-weight:400;font-size:15px;color:var(--sec);letter-spacing:0}
+.per{color:var(--sec);font-size:13px}
+ul{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:11px;flex:1}
+li{display:flex;gap:10px;font-size:15px;color:#dfe3f0;line-height:1.45}
+li:before{content:"";flex:none;width:18px;height:18px;margin-top:1px;border-radius:50%;background:#22B35E url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+.btn{display:flex;justify-content:center;align-items:center;min-height:50px;border-radius:999px;background:var(--glass);border:1px solid var(--line);color:#fff;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;transition:.2s}
+.btn:hover{border-color:rgba(110,139,255,.7)}
+.rec .btn,.btn.wa{background:#22B35E;border-color:#22B35E;box-shadow:0 10px 30px rgba(34,179,94,.3)}
+.ev{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px}
+.ext{display:grid;gap:10px}
+.x{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;border:1px solid var(--line);background:var(--glass);cursor:pointer;font-size:15px}
+.x input{width:20px;height:20px;accent-color:var(--blue)}
+.x b{color:var(--blue2)}
+.total{margin-top:8px;padding:18px;border-radius:18px;background:rgba(6,8,26,.6);border:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
+.total b{font-size:30px;font-weight:900}
+.note{color:var(--sec);font-size:13px;line-height:1.55;margin-top:12px}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.faq div{padding:22px;border-radius:22px;border:1px solid var(--line);background:var(--glass)}
+.faq h3{margin:0 0 8px;font-size:16px;font-weight:600}.faq p{margin:0;color:#c5cadb;font-size:14px;line-height:1.55}
+footer{padding:60px 0 50px;color:var(--sec);font-size:13px;text-align:center}
+.ev ul{flex:none;align-content:start}
+@media(max-width:900px){.grid,.ev,.faq{grid-template-columns:minmax(0,1fr)}.card.rec{order:-1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a class="logo" href="./">Facu <span>Valdez</span></a><a class="back" href="./#trabajos">Ver trabajos</a></header>
+
+  <h1>Planes y <b>precios</b></h1>
+  <p class="lead">Todo lo que incluye cada servicio, para que elijas con tranquilidad. Si tenés dudas o querés algo distinto, lo armamos a tu medida.</p>
+
+  <h2>Gestión de redes</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="name">Presencia</div><div class="sub">Para arrancar con constancia</div>
+      <div class="price">USD 450 <small>/ mes</small></div><div class="per">6 reels por mes</div>
+      <ul><li>6 reels grabados y editados</li><li>Diseño de placas</li><li>Carruseles</li><li>Publicación en tu cuenta</li></ul>
+      <a class="btn" data-plan="Presencia (6 reels, USD 450/mes)">Elegir Presencia</a>
+    </div>
+    <div class="card rec"><span class="tag">El más elegido</span>
+      <div class="name">Crecimiento</div><div class="sub">Para crecer en serio</div>
+      <div class="price">USD 650 <small>/ mes</small></div><div class="per">8 reels por mes</div>
+      <ul><li>8 reels grabados y editados</li><li>Diseño de placas</li><li>Carruseles</li><li>Publicación en tu cuenta</li></ul>
+      <a class="btn" data-plan="Crecimiento (8 reels, USD 650/mes)">Elegir Crecimiento</a>
+    </div>
+    <div class="card">
+      <div class="name">Marca líder</div><div class="sub">Para dominar tu rubro</div>
+      <div class="price">USD 850 <small>/ mes</small></div><div class="per">12 reels por mes</div>
+      <ul><li>12 reels grabados y editados</li><li>Diseño de placas</li><li>Carruseles</li><li>Publicación en tu cuenta</li></ul>
+      <a class="btn" data-plan="Marca líder (12 reels, USD 850/mes)">Elegir Marca líder</a>
+    </div>
+  </div>
+
+  <h2>Cobertura de evento</h2>
+  <div class="ev">
+    <div class="card">
+      <div class="name">Jornada de evento</div><div class="sub">En La Plata</div>
+      <div class="price">USD 450</div><div class="per">4 horas de cobertura</div>
+      <ul><li>Un reel recap del evento</li><li>2 reels de entrevistas o lo que necesites</li><li>Entrega en 5 días hábiles</li></ul>
+    </div>
+    <div class="card">
+      <div class="name">Sumá extras</div><div class="sub">Tocá para agregarlos</div>
+      <div class="ext" style="margin-top:20px">
+        <label class="x"><span>Tomas con dron</span><span><b>+USD 100</b> <input type="checkbox" data-p="100" data-n="dron"></span></label>
+        <label class="x"><span>Edición entregada el mismo día</span><span><b>+USD 50</b> <input type="checkbox" data-p="50" data-n="entrega en el día"></span></label>
+      </div>
+      <div class="total"><span>Total</span><b id="tot">USD 450</b></div>
+      <p class="note">Fuera de La Plata se suma el traslado.</p>
+      <a class="btn wa" style="margin-top:14px" id="evbtn">Reservar fecha por WhatsApp</a>
+    </div>
+  </div>
+
+  <footer>Facu Valdez · Productor audiovisual · La Plata, Argentina</footer>
+</div>
+<script>
+const WA="5492357412727";
+const go=t=>window.open(`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,'_blank','noopener');
+document.querySelectorAll('[data-plan]').forEach(b=>b.addEventListener('click',()=>go(`Hola Facu! Vi los planes y me interesa el plan ${b.dataset.plan}. ¿Cómo seguimos?`)));
+const cb=[...document.querySelectorAll('.ext input')];
+const calc=()=>{const t=450+cb.filter(c=>c.checked).reduce((s,c)=>s+(+c.dataset.p),0);document.getElementById('tot').textContent=`USD ${t}`;return t};
+cb.forEach(c=>c.addEventListener('change',calc));
+document.getElementById('evbtn').addEventListener('click',()=>{const t=calc();const x=cb.filter(c=>c.checked).map(c=>c.dataset.n);go(`Hola Facu! Quiero reservar una cobertura de evento${x.length?` con ${x.join(' y ')}`:''}. Total: USD ${t}. Fecha y lugar: `)});
+</script>
+</body>
+</html>
