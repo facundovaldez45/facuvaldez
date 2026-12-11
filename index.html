@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facu Valdez · Portfolio audiovisual</title><meta property="og:title" content="Facu Valdez · Productor audiovisual"><meta property="og:description" content="Contenido con cámara profesional para negocios y marcas personales."><meta property="og:image" content="media/hero_v.jpg">
+<meta name="claude:search" content="Portfolio audiovisual de un productor de contenido: portada con video en movimiento, trabajos organizados por marca con sus reels, sección de marcas personales y contacto. Diseño oscuro y premium con azul eléctrico y tarjetas de vidrio, al estilo de la web de una productora.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: productora premium, segura y sobria.
+   IDEA: la web se comporta como un reel de presentación: pantalla completa, cortes limpios.
+   PICTURE: Facu trabajando en video a pantalla completa; luego las piezas en formato vertical.
+   COLOUR and TYPE: noche azulada #06081A, azul #2449E8, celeste #6E8BFF; Inter liviana y muy grande.
+   LAYOUT: portada total, franja de números, casos por marca en filas de reels, contacto final. */
+:root{color-scheme:dark;--bg:#06081A;--bg2:#0D1236;--ink:#F8F9FC;--sec:#8992A7;--blue:#2449E8;--blue2:#6E8BFF;--line:rgba(255,255,255,.10);--glass:rgba(255,255,255,.06)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+h2{font-weight:300;font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.lead{color:var(--sec);max-width:58ch;margin:14px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,18px);transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.on{background:rgba(6,8,26,.72);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-color:var(--line)}
+.logo{font-weight:800;letter-spacing:-.02em;font-size:18px}.logo b{color:var(--blue2);font-weight:800}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14px;color:#cfd3e2}
+.nav ul a:hover{color:#fff}
+.cta{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;background:var(--blue);color:#fff;font-weight:500;font-size:15px;box-shadow:0 10px 30px rgba(36,73,232,.35);transition:transform .2s,background .2s}
+.cta:hover{transform:translateY(-1px);background:#2f56ff}
+.cta.ghost{background:rgba(255,255,255,.08);box-shadow:none;border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(14px)}
+@media(max-width:760px){.nav ul{display:none}}
+</style>
+<nav class="nav" id="nav">
+  <a class="logo" href="#top">Facu <b>Valdez</b></a>
+  <ul><li><a href="#clientes">Clientes</a></li><li><a href="#trabajos">Trabajos</a></li><li><a href="#personales">Marcas personales</a></li><li><a href="#servicios">Servicios</a></li></ul>
+  <a class="cta" href="#contacto">Hablemos</a>
+</nav>
+
+<style>
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero .hbg{position:absolute;inset:-6%;width:112%;height:112%;object-fit:cover;z-index:-2;filter:blur(38px) brightness(.5) saturate(1.2)}
+.hcard{position:absolute;right:max(6vw,24px);top:50%;transform:translateY(-46%);height:min(76vh,720px);aspect-ratio:9/16;border-radius:30px;overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 0 8px rgba(255,255,255,.04);z-index:0}
+.hero .wrap{position:relative;z-index:1}
+.hcard video{width:100%;height:100%;object-fit:cover;display:block}
+.rec{position:absolute;top:14px;left:14px;display:flex;align-items:center;gap:7px;font-size:12px;font-weight:500;padding:6px 11px;border-radius:999px;background:rgba(16,17,20,.45);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.22)}
+.rec i{width:7px;height:7px;border-radius:50%;background:#FF3B5C;animation:bl 1.4s infinite}
+@keyframes bl{50%{opacity:.25}}
+@media(max-width:900px){.hero{flex-direction:column;align-items:stretch;justify-content:flex-end;padding-top:84px}.hcard{position:relative;right:auto;top:auto;transform:none;height:38vh;margin:0 auto 4px;border-radius:24px}.hero .wrap{padding-bottom:40px}.hero h1{margin-top:16px}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,8,26,.92) 0%,rgba(6,8,26,.55) 45%,rgba(6,8,26,.15) 75%),linear-gradient(0deg,var(--bg) 0%,rgba(6,8,26,0) 40%)}
+.hero .wrap{width:100%;padding-bottom:clamp(48px,9vh,110px)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#dfe4ff;padding:7px 14px;border-radius:999px;background:rgba(36,73,232,.28);border:1px solid rgba(110,139,255,.4);backdrop-filter:blur(14px)}
+.tag i{width:7px;height:7px;border-radius:50%;background:#22B35E;box-shadow:0 0 0 4px rgba(34,179,94,.2)}
+.hero h1{font-weight:300;font-size:clamp(44px,7.6vw,104px);line-height:.98;letter-spacing:-.035em;margin:22px 0 0;max-width:12ch}
+.hero h1 strong{font-weight:800;color:#fff}
+.hero p{font-size:clamp(16px,1.6vw,19px);color:#cdd3e6;max-width:46ch;margin:20px 0 30px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:600px){.hero::after{background:linear-gradient(0deg,var(--bg) 8%,rgba(6,8,26,.55) 55%,rgba(6,8,26,.25) 100%)}}
+</style>
+<header class="hero" id="top">
+  <video class="hbg" autoplay muted loop playsinline preload="auto" poster="media/hero_v.jpg" src="media/hero_v.mp4" aria-hidden="true"></video>
+  <div class="hcard"><video autoplay muted loop playsinline preload="auto" poster="media/hero_v.jpg" src="media/hero_v.mp4"></video><span class="rec"><i></i>Grabando</span></div>
+  <div class="wrap">
+    <span class="tag"><i></i>Productor audiovisual · Estrategia de contenido</span>
+    <h1>Contenido que hace que las marcas <strong>se vean y vendan</strong>.</h1>
+    <p>Grabación con cámara profesional y dron, edición y estrategia para empresas y marcas personales que quieren crecer en redes.</p>
+    <div class="acts"><a class="cta" href="#trabajos">Ver trabajos</a><a class="cta ghost" href="#contacto">Contratar</a></div>
+  </div>
+</header>
+
+<style>
+.nums{border-block:1px solid var(--line);background:linear-gradient(180deg,var(--bg),var(--bg2))}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:34px}
+.num b{display:block;font-weight:900;font-size:clamp(34px,4.4vw,54px);line-height:1;letter-spacing:-.03em;color:var(--blue2);text-shadow:0 0 28px rgba(36,73,232,.55)}
+.num span{display:block;margin-top:8px;color:var(--sec);font-size:14px;max-width:22ch}
+@media(max-width:760px){.nums .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.marquee{overflow:hidden;padding:22px 0;border-bottom:1px solid var(--line);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;gap:46px;width:max-content;animation:mq 38s linear infinite;font-weight:600;font-size:clamp(18px,2vw,24px);color:#9aa3bd;letter-spacing:-.01em}
+.track span{white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<section class="nums">
+  <div class="wrap">
+    <div class="num"><b>6,5 M</b><span>vistas en TikTok con un solo video para Lemon</span></div>
+    <div class="num"><b>650 K</b><span>vistas del mismo video en Instagram</span></div>
+    <div class="num"><b>+30</b><span>marcas acompañadas</span></div>
+    <div class="num"><b>5,4 M</b><span>seguidores suman las cuentas con las que trabajo</span></div>
+  </div>
+</section>
+<div class="marquee" aria-label="Marcas"><div class="track" id="track"></div></div>
+
+<style>
+.sec{padding:clamp(64px,9vw,120px) 0 0}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:30px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:#cfd3e2;font:500 14px Inter,sans-serif;cursor:pointer;transition:.2s}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.chip:focus-visible,.card:focus-visible,.cta:focus-visible{outline:2px solid var(--blue2);outline-offset:3px}
+.case{padding:26px 0;border-top:1px solid var(--line)}
+.case-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 18px;margin-bottom:16px}
+.case h3{margin:0;font-weight:600;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.02em}
+.case .rub{color:var(--sec);font-size:14px}
+.case .cnt{font-size:13px;color:#aab3d6}
+.row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}
+.card{position:relative;flex:0 0 clamp(158px,17vw,214px);aspect-ratio:9/16;border-radius:22px;overflow:hidden;scroll-snap-align:start;cursor:pointer;border:1px solid rgba(255,255,255,.14);background:radial-gradient(120% 80% at 30% 10%,rgba(110,139,255,.30),transparent 60%),linear-gradient(160deg,#121a4a,#070a1f);box-shadow:0 18px 40px rgba(0,0,0,.35);transition:transform .35s,border-color .35s}
+.card:hover{transform:translateY(-4px);border-color:rgba(110,139,255,.6)}
+.card video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px}
+.card .ph b{font-weight:800;font-size:44px;letter-spacing:-.04em;color:rgba(255,255,255,.14)}
+.card .ph small{position:absolute;bottom:52px;left:0;right:0;color:#8f9bd0;font-size:12px}
+.card .play{position:absolute;left:12px;bottom:12px;display:flex;align-items:center;gap:8px;padding:7px 12px 7px 9px;border-radius:999px;background:rgba(16,17,20,.45);backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(255,255,255,.22);font-size:12px;font-weight:500}
+.card .play::before{content:"";width:0;height:0;border-left:8px solid #fff;border-block:5px solid transparent;margin-left:3px}
+.shine{position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.07) 50%,transparent 70%);background-size:250% 100%;animation:sh 2.6s ease-in-out infinite}
+@keyframes sh{from{background-position:120% 0}to{background-position:-120% 0}}
+.badge{position:absolute;top:12px;left:12px;font-size:11px;padding:4px 9px;border-radius:999px;background:rgba(36,73,232,.55);border:1px solid rgba(255,255,255,.2)}
+.note{color:var(--sec);font-size:13px;margin:6px 0 0}
+</style>
+<style>
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:30px}
+.acc{position:relative;display:flex;flex-direction:column;padding:22px;border-radius:26px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 18px 40px rgba(0,0,0,.28);transition:transform .3s,border-color .3s}
+.acc:hover{transform:translateY(-4px);border-color:rgba(110,139,255,.6)}
+.acc .av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:16px;background:radial-gradient(circle at 30% 25%,#6E8BFF,#2449E8);border:2px solid rgba(255,255,255,.35);margin-bottom:18px}
+.acc .fol{font-weight:900;font-size:40px;line-height:1;letter-spacing:-.03em;color:var(--blue2);text-shadow:0 0 24px rgba(36,73,232,.5)}
+.acc .fl{color:var(--sec);font-size:13px;margin-top:4px}
+.acc .an{font-weight:600;font-size:17px;margin-top:18px;letter-spacing:-.01em}
+.acc .ah{color:#aab3d6;font-size:13px}
+.acc .ar{color:var(--sec);font-size:13px;margin-top:6px;flex:1}
+.acc .go{margin-top:16px;align-self:flex-start;font-size:13px;font-weight:500;padding:7px 13px;border-radius:999px;background:rgba(36,73,232,.5);border:1px solid rgba(255,255,255,.2)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.igl{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:#cfd3e2;padding:6px 12px;border-radius:999px;background:var(--glass);border:1px solid var(--line);transition:.2s}
+.igl b{color:var(--blue2);font-weight:700}
+.igl:hover{border-color:rgba(110,139,255,.6);color:#fff}
+</style>
+<section class="sec" id="clientes">
+  <div class="wrap">
+    <h2>Cuentas con las que trabajo</h2>
+    <p class="lead">Marcas personales y empresas que confían su contenido en mí. Tocá cualquiera para ver su perfil.</p>
+    <div class="wall" id="wall"></div>
+  </div>
+</section>
+
+<section class="sec" id="trabajos">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>Marcas y empresas</h2><p class="lead">Reels grabados con cámara profesional, editados para retener y pensados para que cada marca muestre lo mejor que tiene.</p></div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar por rubro"></div>
+    </div>
+    <div id="empresas"></div>
+  </div>
+</section>
+
+<section class="sec" id="personales">
+  <div class="wrap">
+    <div class="head"><div><h2>Marcas personales</h2><p class="lead">Estrategia, guion y producción para profesionales que quieren ser referentes en su rubro. Desde agentes de la red Century 21 hasta referentes de la nutrición.</p></div></div>
+    <div id="pers"></div>
+  </div>
+</section>
+
+<section class="sec" id="propia">
+  <div class="wrap">
+    <div class="head"><div><h2>Mi marca</h2><p class="lead">Lo que hago para otros también lo pruebo en mi propia cuenta.</p></div><a class="cta ghost" href="https://www.instagram.com/facu_valdez/">@facu_valdez</a></div>
+    <div id="mine"></div>
+  </div>
+</section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.box{padding:26px;border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(16px)}
+.box .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:rgba(36,73,232,.5);border:1px solid rgba(255,255,255,.2);margin-bottom:18px}
+.box h3{margin:0 0 8px;font-weight:600;font-size:20px;letter-spacing:-.01em}
+.box p{margin:0;color:var(--sec)}
+@media(max-width:860px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="servicios">
+  <div class="wrap">
+    <h2>Cómo trabajo</h2>
+    <div class="svc">
+      <div class="box"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="3" y="6" width="13" height="12" rx="3"/><path d="M16 10l5-3v10l-5-3z"/></svg></div><h3>Producción</h3><p>Grabación con cámara profesional y dron, en tu local, oficina o evento. Luz, sonido y encuadre cuidados.</p></div>
+      <div class="box"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M4 7h16M4 12h10M4 17h13"/></svg></div><h3>Guion y estrategia</h3><p>Qué decir, a quién y en qué orden. Ganchos, formatos y una línea de contenido que lleva a la venta.</p></div>
+      <div class="box"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M5 4l14 8-14 8z"/></svg></div><h3>Edición</h3><p>Ritmo, subtítulos, color y sonido pensados para retener en los primeros segundos y en el feed.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{margin:clamp(64px,9vw,120px) 0 0;padding:clamp(48px,7vw,90px) 0;background:radial-gradient(70% 120% at 80% 0%,rgba(36,73,232,.45),transparent 60%),linear-gradient(180deg,var(--bg2),var(--bg));border-top:1px solid var(--line)}
+.contact h2{font-size:clamp(36px,5.4vw,64px);max-width:16ch}
+.contact .acts{margin-top:28px}
+footer{padding:26px 0 40px;color:#6f7896;font-size:13px}
+</style>
+<section class="contact" id="contacto">
+  <div class="wrap">
+    <h2>¿Tu marca es la próxima?</h2>
+    <p class="lead">Escribime por Instagram y contame qué querés mostrar. Te respondo con una propuesta a medida.</p>
+    <div class="acts"><a class="cta" href="https://ig.me/m/facu_valdez">Escribime por Instagram</a><a class="cta ghost" href="https://www.instagram.com/facu_valdez/">Ver mi perfil</a></div>
+  </div>
+  <footer><div class="wrap">Facu Valdez · Productor audiovisual · Argentina</div></footer>
+</section>
+
+<style>
+.modal{position:fixed;inset:0;z-index:50;display:none;place-items:center;background:rgba(3,4,12,.82);backdrop-filter:blur(10px);padding:20px}
+.modal.on{display:grid}
+.player{position:relative;height:min(86vh,820px);aspect-ratio:9/16;max-width:92vw;border-radius:26px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.18)}
+.player video{width:100%;height:100%;object-fit:contain;background:#000}
+.player .msg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:30px;color:#cfd3e2}
+.x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(16,17,20,.5);color:#fff;font-size:22px;cursor:pointer;z-index:2}
+.cap{position:absolute;left:16px;bottom:16px;right:70px;font-size:14px;font-weight:500;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+</style>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Reproductor">
+  <div class="player"><button class="x" id="close" aria-label="Cerrar">×</button><div id="stage"></div><div class="cap" id="cap"></div></div>
+</div>
+
+<script>
+{
+const E=[
+ {m:"Century 21 Argentina",h:"century21arg",fol:18452,r:"Eventos corporativos",t:"Real estate",n:5,f:1},
+ {m:"Fit Club",h:"fit.clublp",fol:6790,r:"Gimnasio · La Plata",t:"Salud y deporte",n:5,f:6},
+ {m:"Mamba",h:"mamba.color",fol:30199,r:"Fábrica de pinturas y revestimientos",t:"Industria",n:4,f:11},
+ {m:"Ferretería Bahía Blanca",h:"ferreteriabahiablanca",fol:1700,r:"Ferretería",t:"Comercio",n:4,f:15},
+ {m:"Isometal",h:"isometalsrl",fol:2501,r:"Perfiles de aluminio · La Plata",t:"Industria",n:4,f:19},
+ {m:"Kroquet",h:"kroquet.barf",fol:350,r:"Alimentación BARF para mascotas",t:"Comercio",n:4,f:23},
+ {m:"Ancestros",h:"ancestros.yerbamate",fol:949,r:"Yerba mate de especialidad",t:"Gastronomía",n:4,f:27},
+ {m:"Peluquería La Plata",h:"peluquerialaplata",fol:1623,r:"Peluquería y barbería",t:"Servicios",n:4,f:31},
+ {m:"Salto Xtreme",h:"saltoxtremepark",fol:25912,r:"Parque de camas elásticas",t:"Entretenimiento",n:4,f:35},
+ {m:"Molina Store",h:"molinastorelp._",fol:16633,r:"Productos y servicio técnico Apple",t:"Comercio",n:4,f:39},
+ {m:"JR Cubiertas Importadas",h:"jr.cubiertas.importadas",fol:34859,r:"Importadora de cubiertas · La Plata",t:"Comercio",n:3,f:57},
+ {m:"Tierra Bruta",h:"tierra_bruta",fol:34171,r:"Regalos, hogar y deco · La Plata",t:"Comercio",n:5,f:70},
+ {m:"Pata Jurásica",r:"Gastronomía · carnes",t:"Gastronomía",n:4,f:43},
+ {m:"Taurus",r:"Tienda de carnes",t:"Gastronomía",n:1,f:77}];
+const P=[
+ {m:"Emma Cestaro",h:"nutricion.cestaro",fol:4624205,r:"Nutrición",n:4,f:66},
+ {m:"Verónica Pagola",h:"vpagolac21",fol:6699,r:"Century 21",n:4,f:47},
+ {m:"Mariano Canedo",h:"marianocanedo.c21",fol:22491,r:"Coach empresarial · Century 21",n:3,f:51},
+ {m:"Guille Ledezma",h:"guilleledesmaok",fol:108546,r:"Programa BALANCE · Más Impacto",n:3,f:63},
+ {m:"Ana Storni",h:"nutricion.anastorni",fol:502586,r:"Nutrición",n:3,f:60},
+ {m:"Claudia Palomeque",h:"claudiapalomequecentury21",fol:2975,r:"Century 21 Alianza Urbana",n:3,f:54}];
+const M=[{m:"Facu Valdez",h:"facu_valdez",fol:12333,r:"Contenido propio",n:7,f:101,labels:["TikTok · 6,5 M","TOFU MOFU BOFU","Herramientas con IA","¿Hay que gastar mucho?","Malo, bueno, brutal","Top 10 negocios online","Rutina con IA"]}];
+const C=[
+ {m:"Gloria Díez",h:"gloriadiez.oficial",fol:8603,r:"Naturópata integrativa"},
+ {m:"Pastores Bianchi",h:"pastoresbianchi",fol:11672,r:"Ministerio Shalom"},
+ ...E.filter(c=>c.fol>=5000),...P.filter(c=>c.fol>=5000)
+].sort((a,b)=>b.fol-a.fol);
+const V={};for(let k=1;k<=74;k++)V[k]=`v/${String(k).padStart(2,"0")}.mp4`;V[77]="v/77.mp4";V[101]="v/76.mp4";V[102]="v/75.mp4";[1,6,7,8,9].forEach((n,i)=>V[103+i]=`v/m${n}.mp4`);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ini=s=>s.split(/\s+/).filter(w=>/^[A-ZÁÉÍÓÚÑ]/.test(w)).slice(0,2).map(w=>w[0]).join('');
+const fmt=n=>n>=1e6?(n/1e6).toFixed(1).replace('.',',')+' M':n>=1e5?Math.floor(n/1e3)+' mil':n>=1e3?(n/1e3).toFixed(1).replace('.',',')+' mil':String(n);
+const ig=h=>`https://www.instagram.com/${h}/`;
+const prof=c=>c.h?`<a class="igl" href="${ig(c.h)}" target="_blank" rel="noopener">@${esc(c.h)}${c.fol>=5000?` · <b>${fmt(c.fol)}</b> seguidores`:''}<span aria-hidden="true">↗</span></a>`:'';
+const card=(c,i)=>{const k=c.f+i,src=V[k];const lab=c.labels?c.labels[i]:'';
+ return `<div class="card" tabindex="0" role="button" data-k="${k}" data-m="${esc(c.m)}" aria-label="Reproducir video ${i+1} de ${esc(c.m)}">${src?`<video src="${src}" poster="${src.replace("v/","p/").replace(".mp4",".jpg")}" muted playsinline preload="none"></video>`:`<div class="shine"></div><div class="ph"><b>${esc(ini(c.m))}</b><small>Video ${i+1}</small></div>`}${lab?`<span class="badge">${esc(lab)}</span>`:''}<span class="play">Ver</span></div>`};
+const block=c=>`<article class="case" data-t="${esc(c.t||'')}"><div class="case-top"><div><h3>${esc(c.m)}</h3><div class="rub">${esc(c.r)}</div></div><div class="meta">${prof(c)}<span class="cnt">${c.n} ${c.n===1?"pieza":"piezas"}</span></div></div><div class="row">${Array.from({length:c.n},(_,i)=>card(c,i)).join('')}</div></article>`;
+document.getElementById('wall').innerHTML=C.map(c=>`<a class="acc" href="${ig(c.h)}" target="_blank" rel="noopener"><span class="av">${esc(ini(c.m))}</span><span class="fol">${fmt(c.fol)}</span><span class="fl">seguidores</span><span class="an">${esc(c.m)}</span><span class="ah">@${esc(c.h)}</span><span class="ar">${esc(c.r)}</span><span class="go">Ver perfil ↗</span></a>`).join('');
+document.getElementById('empresas').innerHTML=E.map(block).join('');
+document.getElementById('pers').innerHTML=P.map(block).join('');
+document.getElementById('mine').innerHTML=M.map(block).join('');
+const all=[...E,...P].map(c=>c.m);document.getElementById('track').innerHTML=[...all,...all].map(m=>`<span>${esc(m)}</span>`).join('');
+const tags=['Todos',...new Set(E.map(c=>c.t))];const fl=document.getElementById('filters');
+fl.innerHTML=tags.map((t,i)=>`<button class="chip" aria-pressed="${i===0}">${esc(t)}</button>`).join('');
+fl.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;fl.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));const t=b.textContent;document.querySelectorAll('#empresas .case').forEach(a=>a.style.display=(t==='Todos'||a.dataset.t===t)?'':'none')});
+const modal=document.getElementById('modal'),stage=document.getElementById('stage'),cap=document.getElementById('cap');
+const open=el=>{const k=+el.dataset.k,src=V[k];cap.textContent=el.dataset.m;stage.innerHTML=src?`<video src="${src}" controls autoplay playsinline></video>`:`<div class="msg">Este video se carga en la próxima versión.</div>`;modal.classList.add('on');document.getElementById('close').focus()};
+const shut=()=>{modal.classList.remove('on');stage.innerHTML=''};
+document.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)open(c);if(e.target===modal)shut()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')shut();const c=e.target.closest&&e.target.closest('.card');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(c)}});
+document.getElementById('close').addEventListener('click',shut);
+document.querySelectorAll('.card video').forEach(v=>{const c=v.closest('.card');c.addEventListener('mouseenter',()=>{v.play().catch(()=>{})});c.addEventListener('mouseleave',()=>{v.pause()})});
+const nav=document.getElementById('nav');const onS=()=>nav.classList.toggle('on',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+
+}
+</script>
+</body>
+</html>
