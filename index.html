@@ -290,6 +290,7 @@ footer{padding:26px 0 40px;color:#6f7896;font-size:13px}
 <script>
 {
 const E=[
+ {m:"Lemon",r:"Fintech · billetera y tarjeta",t:"Fintech",n:4,f:78,labels:["TikTok · 6,5 M","UGC","UGC","Viaje a Brasil"]},
  {m:"Century 21 Argentina",h:"century21arg",fol:18452,r:"Eventos corporativos",t:"Real estate",n:5,f:1},
  {m:"Fit Club",h:"fit.clublp",fol:6790,r:"Gimnasio · La Plata",t:"Salud y deporte",n:5,f:6},
  {m:"Mamba",h:"mamba.color",fol:30199,r:"Fábrica de pinturas y revestimientos",t:"Industria",n:4,f:11},
@@ -311,13 +312,13 @@ const P=[
  {m:"Guille Ledezma",h:"guilleledesmaok",fol:108546,r:"Programa BALANCE · Más Impacto",n:3,f:63},
  {m:"Ana Storni",h:"nutricion.anastorni",fol:502586,r:"Nutrición",n:3,f:60},
  {m:"Claudia Palomeque",h:"claudiapalomequecentury21",fol:2975,r:"Century 21 Alianza Urbana",n:3,f:54}];
-const M=[{m:"Facu Valdez",h:"facu_valdez",fol:12333,r:"Contenido propio",n:7,f:101,labels:["TikTok · 6,5 M","TOFU MOFU BOFU","Herramientas con IA","¿Hay que gastar mucho?","Malo, bueno, brutal","Top 10 negocios online","Rutina con IA"]}];
+const M=[{m:"Facu Valdez",h:"facu_valdez",fol:12333,r:"Contenido propio",n:6,f:102,labels:["TOFU MOFU BOFU","Herramientas con IA","¿Hay que gastar mucho?","Malo, bueno, brutal","Top 10 negocios online","Rutina con IA"]}];
 const C=[
  {m:"Gloria Díez",h:"gloriadiez.oficial",fol:8603,r:"Naturópata integrativa"},
  {m:"Pastores Bianchi",h:"pastoresbianchi",fol:11672,r:"Ministerio Shalom"},
  ...E.filter(c=>c.fol>=5000),...P.filter(c=>c.fol>=5000)
 ].sort((a,b)=>b.fol-a.fol);
-const V={};for(let k=1;k<=74;k++)V[k]=`v/${String(k).padStart(2,"0")}.mp4`;V[77]="v/77.mp4";V[101]="v/76.mp4";V[102]="v/75.mp4";[1,6,7,8,9].forEach((n,i)=>V[103+i]=`v/m${n}.mp4`);
+const V={};for(let k=1;k<=74;k++)V[k]=`v/${String(k).padStart(2,"0")}.mp4`;V[77]="v/77.mp4";V[78]="v/76.mp4";V[79]="v/78.mp4";V[80]="v/79.mp4";V[81]="v/80.mp4";V[101]="v/76.mp4";V[102]="v/75.mp4";[1,6,7,8,9].forEach((n,i)=>V[103+i]=`v/m${n}.mp4`);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ini=s=>s.split(/\s+/).filter(w=>/^[A-ZÁÉÍÓÚÑ]/.test(w)).slice(0,2).map(w=>w[0]).join('');
 const fmt=n=>n>=1e6?(n/1e6).toFixed(1).replace('.',',')+' M':n>=1e5?Math.floor(n/1e3)+' mil':n>=1e3?(n/1e3).toFixed(1).replace('.',',')+' mil':String(n);
