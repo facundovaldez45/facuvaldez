@@ -65,12 +65,19 @@ h2{font-weight:300;font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spac
 .hero h1 strong{font-weight:800;color:#fff}
 .hero p{font-size:clamp(16px,1.6vw,19px);color:#cdd3e6;max-width:46ch;margin:20px 0 30px}
 .acts{display:flex;flex-wrap:wrap;gap:12px}
+.okxp{display:inline-flex;align-items:center;gap:10px;margin-bottom:14px;padding:6px 16px 6px 6px;border-radius:999px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(14px);font-size:14px;font-weight:500;color:#fff;transition:transform 160ms cubic-bezier(.23,1,.32,1)}
+.okxp:active{transform:scale(.97)}
+.okxp i{width:30px;height:30px;border-radius:999px;background:#000;display:grid;place-items:center}
+.okxp i svg{display:block}
+.okxp em{font-style:normal;color:var(--sec)}
+
 @media(max-width:600px){.hero::after{background:linear-gradient(0deg,var(--bg) 8%,rgba(6,8,26,.55) 55%,rgba(6,8,26,.25) 100%)}}
 </style>
 <header class="hero" id="top">
   <video class="hbg" autoplay muted loop playsinline preload="auto" poster="media/hero_v.jpg" src="media/hero_v.mp4" aria-hidden="true"></video>
   <div class="hcard"><video autoplay muted loop playsinline preload="auto" poster="media/hero_v.jpg" src="media/hero_v.mp4"></video><span class="rec"><i></i>Grabando</span></div>
   <div class="wrap">
+    <a class="okxp" href="okx.html"><i><svg width="14" height="14" viewBox="0 0 3 3" aria-hidden="true"><path fill="#fff" d="M0 0h1v1H0zM2 0h1v1H2zM1 1h1v1H1zM0 2h1v1H0zM2 2h1v1H2z"/></svg></i>Descargá OKX <em>iPhone y Android</em></a><br>
     <span class="tag"><i></i>Productor audiovisual · Estrategia de contenido</span>
     <h1>Contenido que hace que las marcas <strong>se vean y vendan</strong>.</h1>
     <p>Grabación con cámara profesional y dron, edición y estrategia para empresas y marcas personales que quieren crecer en redes.</p>
